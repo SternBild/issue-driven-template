@@ -1,0 +1,33 @@
+name: "✨ やりたいこと"
+description: "新機能の追加や修正したいこと"
+title: "[TODO] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: "何をしたいか？"
+      placeholder: "例：ユーザーがログインできる機能を作りたい"
+    validations:
+      required: true
+  
+  - type: textarea
+    id: claude-instruction
+    attributes:
+      label: "AIへの具体的な指示"
+      placeholder: |
+        例：
+        - HTMLとJavaScriptでログインフォームを作成
+        - メールアドレスとパスワードの入力欄
+        - 入力チェック機能も付ける
+    validations:
+      required: true
+  
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "完了したと言えるのはどんな状態？"
+      value: |
+        - [ ] 動作確認できた
+        - [ ] 必要に応じてテスト追加
+        - [ ] READMEに使い方を書いた

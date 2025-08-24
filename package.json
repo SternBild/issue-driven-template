@@ -1,0 +1,8 @@
+{
+  "name": "issue-driven-project",
+  "version": "1.0.0",
+  "scripts": {
+    "claude": "node claude-helper.js",
+    "setup": "./setup.sh"
+  }
+}
